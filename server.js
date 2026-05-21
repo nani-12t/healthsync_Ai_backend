@@ -455,3 +455,5 @@ connectToDatabase()
     console.error('Failed to start server due to database connection error:', err);
     process.exit(1);
   });
+
+export default app;
